@@ -2,6 +2,10 @@
 
 # Laravel Rust Clearbit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-clearbit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-clearbit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-clearbit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-clearbit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-clearbit?style=flat-square)](LICENSE.md)
+
 [Clearbit](https://clearbit.com/) API client for [Laravel for Rust](https://laravel.com/rust): person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector.
 
 Rust port of [jeffersongoncalves/laravel-clearbit](https://github.com/jeffersongoncalves/laravel-clearbit). The resource objects are flattened into methods (`clearbit.company(domain)` instead of `company()->find(domain)`).
