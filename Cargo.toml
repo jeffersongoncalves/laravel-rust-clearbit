@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-clearbit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Clearbit API client for Laravel for Rust: person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-clearbit"
+keywords = ["laravel", "clearbit", "enrichment", "sales", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
