@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-clearbit](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-clearbit = "0.1"
+jeffersongoncalves-laravel-rust-clearbit = "0.1"
 ```
 
 ```rust
